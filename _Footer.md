@@ -1,0 +1,1 @@
+> We are Provide Customized [Mannequins & Dress Form](http://www.mannequinshouse.in/shop) as per buyer requirement if want or searching Dress Form & Mannequins So visi us site [Mannequins House](http://www.mannequinshouse.in)  
